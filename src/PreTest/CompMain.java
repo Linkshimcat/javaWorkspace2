@@ -39,11 +39,11 @@ class Complex {
 public class CompMain {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("첫 번째 복소수 입력: ");
+        System.out.print("첫 번째 복소수 입력: ");
         int real = sc.nextInt();
         int imagin = sc.nextInt();
         Complex comp1 = new Complex(real, imagin);
-        System.out.println("두 번째 복소수 입력: ");
+        System.out.print("두 번째 복소수 입력: ");
         real = sc.nextInt();
         imagin = sc.nextInt();
         Complex comp2 = new Complex(real, imagin);

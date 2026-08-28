@@ -1,9 +1,9 @@
 package com.section2;
-import com.section.First;
+//import com.section.Friend;
 
 public class Test {
     public static void main(String[] args) {
-        First.Friend f = new First.Friend();
-        First ff = new First();
+//        Friend f = new Friend();
+//        Friend ff = new Friend();
     }
 }

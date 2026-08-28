@@ -1,7 +1,7 @@
 package com.section;
 import java.util.Scanner;
 
-public class First {
+public class Friend {
     int a;
     public void setA(int a) {
         this.a = a;
@@ -13,10 +13,10 @@ public class First {
         System.out.println(a + b);
     }
 
-    public static class Friend{
+    public static class Friends{
         String name; //멤버 변수
 
-        public Friend() {
+        public Friends() {
             this.name = "이윤재";
         }
         public void setName(String name) { //setter는 파라미터가 필요함.
@@ -31,8 +31,8 @@ public class First {
     public static void main(String[] args) { // 시작을 알려줌
         Scanner sc = new Scanner(System.in);
 
-        Friend f1 = new Friend();
-        Friend f2 = new Friend();
+        Friends f1 = new Friends();
+        Friends f2 = new Friends();
         String result = f1.getName();
         System.out.println(result);
         f2.setName("티니핑");

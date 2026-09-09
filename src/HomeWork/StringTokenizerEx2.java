@@ -24,7 +24,6 @@ public class StringTokenizerEx2 {
         }
 
         Arrays.sort(scores);
-
         System.out.println("오름차순 정렬");
         for (int score : scores) {
             System.out.print(score + " ");

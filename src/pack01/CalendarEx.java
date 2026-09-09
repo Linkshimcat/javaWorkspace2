@@ -31,6 +31,10 @@ public class CalendarEx {
             case Calendar.FRIDAY: System.out.println("금요일");break;
             case Calendar.SATURDAY:  System.out.println("토요일");break;
         }
+        System.out.println(message + "시간 " + hour24 + ":" + minute +":" + second);
+        System.out.println(message+year+"년 "+month+"월"+day+"일");
+        System.out.println("1000분의 1초 (0~999): " + milliSecond);
+        System.out.println("이 달의 마지막 날: " + lastDate);
     }
 
 

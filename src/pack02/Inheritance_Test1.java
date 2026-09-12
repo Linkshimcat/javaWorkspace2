@@ -1,7 +1,7 @@
 package pack02;
 
 //Parent 클래스와 Child클래스 정의
-public class Parent {
+class Parent {
     int age;
     public void eat() {
         System.out.println("밥을 먹자.");

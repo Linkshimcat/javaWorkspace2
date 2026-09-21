@@ -1,3 +1,4 @@
+/*
 package HomeWork;
 
 class Fruit {
@@ -27,3 +28,4 @@ public class FruitUpCasting {
 
     }
 }
+*/

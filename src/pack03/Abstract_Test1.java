@@ -1,3 +1,4 @@
+/*
 package pack03;
 
 abstract class Animal {
@@ -33,3 +34,5 @@ public class Abstract_Test1 {
         cat.walk();
     }
 }
+
+ */

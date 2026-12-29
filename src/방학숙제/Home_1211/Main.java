@@ -1,0 +1,45 @@
+//1211 이윤재
+package 방학숙제.Home_1211;
+
+interface Switchable {
+    void turnOn();
+    void turnOff();
+}
+
+class TV implements Switchable {
+    private int channel;
+    public TV(int channel) {
+        this.channel = channel;
+    }
+    public void turnOn() {
+        System.out.println("TV를 켭니다. (채널 : " + channel + ")");
+    }
+    public void turnOff() {
+        System.out.println("TV를 끕니다.");
+    }
+}
+
+class Lamp implements Switchable {
+    private int brightness;
+    public Lamp(int brightness) {
+        this.brightness = brightness;
+    }
+    public void turnOn() {
+        System.out.println("전등을 켭니다. (밝기 : " + brightness + "단계)");
+    }
+    public void turnOff() {
+        System.out.println("전등을 끕니다.");
+    }
+}
+
+public class Main {
+    public static void main() {
+        TV tv = new TV(7);
+        Lamp lamp = new Lamp(3);
+
+        tv.turnOn();
+        lamp.turnOn();
+        tv.turnOff();
+        lamp.turnOff();
+    }
+}

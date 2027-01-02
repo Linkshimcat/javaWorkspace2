@@ -14,7 +14,7 @@ class Person {
     }
 
     public void printInfo() {
-        System.out.println("이름 :"  + name);
+        System.out.print("이름 :"  + name);
         System.out.println("("  + age + "세)");
     }
 }
@@ -54,28 +54,13 @@ public class Main {
     public static void main() {
         Scanner sc = new Scanner(System.in);
         ArrayList<Person> person = new ArrayList<>();
+        int student = 0;
+        int teacher = 0;
 
         while(true) {
-            System.out.println();
             System.out.print("구분(S : STUDENT, T :  TEACHER) : ");
-            String inputInfo = sc.nextLine();
-
-           /* switch(inputInfo) {
-                case "S" :
-
-                case "T" :
-
-                default:
-                    //총 등록 목록
-                    System.out.println("<<등록 목록>>");
-
-                    //통계
-                    System.out.println("<<통계>>");
-                    System.out.println("총 : ");
-                    System.out.println("학생 : ");
-                    System.out.println("교사 : ");
-                    break;
-            }*/
+            String inputInfo = sc.next();
+            sc.nextLine();
 
             if (inputInfo.equals("S")) {
                 System.out.print("이름 : ");
@@ -84,25 +69,28 @@ public class Main {
                 int age = sc.nextInt();
                 System.out.print("학년 : ");
                 int grade = sc.nextInt();
+                student++;
                 person.add(new Student(name, age, grade));
             }
-            if (inputInfo.equals("T")) {
+            else if (inputInfo.equals("T")) {
                 System.out.print("이름 : ");
                 String name = sc.nextLine();
                 System.out.print("나이 : ");
                 int age = sc.nextInt();
                 System.out.print("담당 과목 : ");
-                String subject = sc.nextLine();
+                String subject = sc.next();
+                teacher++;
                 person.add(new Teacher(name, age, subject));
             } else {
-                //총 등록 목록
                 System.out.println("<<등록 목록>>");
-
-                //통계
+                for (Person person1 : person) {
+                    person1.printInfo();
+                }
+                System.out.println();
                 System.out.println("<<통계>>");
-                System.out.println("총 : ");
-                System.out.println("학생 : ");
-                System.out.println("교사 : ");
+                System.out.println("총 : " + person.size());
+                System.out.println("학생 : " + student);
+                System.out.println("교사 : " + teacher);
                 break;
             }
 
